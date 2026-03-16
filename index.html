@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Pessoal</title>
+  <meta name="description" content="Portfolio pessoal — Design & Desenvolvimento Web" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="logo">
+        <img src="img1.jpg" alt="Elegance" style="height: 70px; width: auto; max-width: 150px; border-radius: 20%;">
+    </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero">Início</a></li>
+        <li><a href="#about">Sobre</a></li>
+        <li><a href="#projects">Projetos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+      <button class="mobile-toggle" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <ul>
+        <li><a href="#hero" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Início</a></li>
+        <li><a href="#about" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Sobre</a></li>
+        <li><a href="#projects" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Projetos</a></li>
+        <li><a href="#contact" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="label">Contabilista</p>
+      <h1>
+        Transformando<br />
+        <span class="text-gold">Dadodos em</span><br />
+        estratégia financeira.
+      </h1>
+      <p class="subtitle">
+        Transformo números em estratégias financeiras sólidas. Focado em conformidade, redução de custos e resultados.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">Ver Projetos</a>
+        <a href="#contact" class="btn-outline">Contacto</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-pill">
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="label">Sobre Mim</p>
+        <h2>
+          Paixão por criar<br />
+          <span class="text-gold">coisas bonitas</span>
+        </h2>
+        <p class="body-text">
+          Sou José Tati, licenciado em Contabilidade e Auditoria pela Faculdade de Economia da Universidade 11 de Novembro.
+          Sou um profissional dedicado, competente, organizado e voltado aos resultados, pelo que procuro uma oportunidade de carreira. Atuo como professor de Contabilidade no ensino médio e como contabilista, combinando a prática profissional com a formação de novos técnicos de Contabilidade. 
+        </p>
+        <p class="body-text">
+           Tenho experiência em contabilidade e gestão financeira. Como professor, o meu objetivo é transmitir conhecimento técnico e prático, preparando os alunos para os desafios do mundo profissional. Sou apaixonado por educação financeira, auditoria e estratégias contabilísticas, sempre buscando atualização constante para oferecer o melhor no ensino e na prática contabilística
+        </p>
+      </div>
+      <div class="about-skills">
+        <h1>Competências</h1>
+        <div class="skills-list">
+          <p>Contabilista e estagiário da OCPA <BR>
+          Tesoureiro  <br> Gestor de Contas <br>Analista financeiro <br>
+        Gestor de Projectos <br>financeiro <br>professor de Contabilidade</p>
+        <div class="stats">
+          <div class="stat">
+            <p class="stat-number">3+</p>
+            <p class="stat-label">Anos Experiência</p>
+          </div>
+          <div class="stat">
+            <p class="stat-number">5+</p>
+            <p class="stat-label">Projetos</p>
+          </div>
+          <div class="stat">
+            <p class="stat-number">3+</p>
+            <p class="stat-label">Clientes</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Trabalhos</p>
+        <h2>Projetos <span class="text-gold">selecionados</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="atividade.png.jpeg" alt="E-Commerce Redesign" />
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-category">Atividade</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <h3>Diálogos Contabilísticos</h3>
+            <p>Participei no último Fórum dos Jovens Contabilistas Angolanos, focado na facturação eletrónica, realizado em Luanda. O evento reuniu jovens profissionais, estudantes e especialistas da área contabilística para discutir a modernização dos processos fiscais em Angola..</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="img2.jpg" alt="Dashboard Analytics" />
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-category">Palestra</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <h3>Abordagem prática da Auditoria no setor público/privado</h3>
+            <p>Educar é a ferramenta mais eficaz para garantir a transparência e o rigor na contabilidade moderna.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="img3.jpg" alt="App de Fitness" />
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-category">Defesa</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <h3> Defesa de Licenciatura em Contabilidade e Auditoria</h3>
+            <p>Mais do que uma formalidade académica, representou o teste de fogo à minha capacidade analítica e ao meu domínio sobre a Auditoria e Gestão Financeira, consolidando a minha base para atuar como um profissional de excelência..</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="projecto.jpg.jpg" alt="Landing Page SaaS" />
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-category">Projetos</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </div>
+            <h3> Análise e Estratégia</h3>
+            <p> Fui responsável por analisar a sustentabilidade económica e financeira de uma nova iniciativa. Utilizando ferramentas de gestão financeira e contabilidade, projetei cenários, avaliei riscos e identifiquei os indicadores de rentabilidade necessários para assegurar que o investimento fosse seguro e lucrativo.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <p class="label">Contacto</p>
+        <h2>Pronto <span class="text-gold">Para</span> Colaborar</h2>
+        <p class="body-text center">
+          Estou sempre aberto a novas oportunidades e colaborações interessantes.
+        </p>
+        <a href="tiburciotaty80@gmail.com" class="btn-primary contact-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          tiburciotaty80@gmail.com
+        </a>
+        <div class="social-links">
+          
+          
+            
+          <a href="https://wa.me/244927100467" target="_blank" style="text-decoration:none; display:inline-block;">
+    <svg width="32" height="32" viewBox="0 0 24 24" xmlns="http://www.w3.org">
+        <circle cx="12" cy="12" r="12" fill="#25D366"/>
+        <path d="M12.011 3.485c-4.703 0-8.528 3.825-8.528 8.527 0 1.503.393 2.914 1.08 4.14l-1.15 4.195 4.29-1.126a8.487 8.487 0 004.308 1.164h.004c4.702 0 8.53-3.828 8.53-8.527 0-2.278-.887-4.42-2.497-6.03a8.47 8.47 0 00-6.047-2.498v.005z" fill="white"/>
+    </svg>
+</a>
+
+
+
+          <a href="tel:+244927100467" style="text-decoration:none;">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="#007bff" xmlns="http://www.w3.org">
+        <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </svg>
+</a>
+</a>
+
+</a>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer">
+      <p>&copy; 2026 José Tibúrcio Simba Tati. Todos os direitos reservados.</p>
+    </div>
+  </section>
+
+</body>
+</html>
